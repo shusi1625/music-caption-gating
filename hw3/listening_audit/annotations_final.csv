@@ -1,0 +1,70 @@
+﻿sample_id,track_id,caption_id,start_seconds,end_seconds,attribute_original,judgment,reason,play_count,annotator,prior_familiarity,prior_item_score_exposure,status
+S01,25381,167,0,10,Ochestral,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,0,10,slow and steady pace,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,0,10,Nature movie or documentary soundtrack-like,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,60,70,Ochestral,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,60,70,slow and steady pace,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,60,70,Nature movie or documentary soundtrack-like,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,110,120,Ochestral,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,110,120,slow and steady pace,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S01,25381,167,110,120,Nature movie or documentary soundtrack-like,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,0,10,Clean and polished,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,0,10,Synthy pop,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,0,10,Clean male vocal from 2000's,not_audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,60,70,Clean and polished,uncertain,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,60,70,Synthy pop,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,60,70,Clean male vocal from 2000's,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,110,120,Clean and polished,uncertain,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,110,120,Synthy pop,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S02,1093794,161,110,120,Clean male vocal from 2000's,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,0,10,"Intriguing, Slowly progressing",uncertain,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,0,10,Electronic tune,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,0,10,Indie platform game,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,60,70,"Intriguing, Slowly progressing",audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,60,70,Electronic tune,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,60,70,Indie platform game,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,110,120,"Intriguing, Slowly progressing",audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,110,120,Electronic tune,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S03,348881,123,110,120,Indie platform game,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,0,10,Rock song,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,0,10,Slow base,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,0,10,Well marked by drums,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,0,10,Distorted guitars,audible,,2,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,60,70,Rock song,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,60,70,Slow base,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,60,70,Well marked by drums,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,60,70,Distorted guitars,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,110,120,Rock song,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,110,120,Slow base,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,110,120,Well marked by drums,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S04,832634,663,110,120,Distorted guitars,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,0,10,Slow and dark,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,0,10,Western style,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,0,10,Rock track,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,0,10,Prominent male vocals,not_audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,0,10,Precussion and guitars,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,60,70,Slow and dark,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,60,70,Western style,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,60,70,Rock track,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,60,70,Prominent male vocals,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,60,70,Precussion and guitars,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,110,120,Slow and dark,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,110,120,Western style,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,110,120,Rock track,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,110,120,Prominent male vocals,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S05,356420,165,110,120,Precussion and guitars,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,0,10,Relaxing,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,0,10,Jazz music,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,0,10,Soothing melody,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,0,10,Brass instruments,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,0,10,Various keyboards,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,60,70,Relaxing,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,60,70,Jazz music,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,60,70,Soothing melody,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,60,70,Brass instruments,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,60,70,Various keyboards,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,110,120,Relaxing,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,110,120,Jazz music,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,110,120,Soothing melody,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,110,120,Brass instruments,audible,,1,P01,처음 듣는 것 같음,없음,rated
+S06,1235608,1097,110,120,Various keyboards,audible,,1,P01,처음 듣는 것 같음,없음,rated

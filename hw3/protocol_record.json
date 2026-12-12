@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "saved_at_kst": "2026-12-12T18:09:15.482864+09:00",
+  "protocol_file": "analysis_protocol.md",
+  "protocol_sha256": "c8b6963a0c31bec836c87a22ae097b1634aee2f160e259636ff7c6f5c0252624",
+  "preflight_sha256": "9f939ca5f414d184b8d3293421c4da3d6a328555bf3675f1ad552604fc2d4313",
+  "hw2_protected_files_sha256": {
+    "research_package\\hw2_paper\\main.tex": "0605bdee51e9b046b642bbf9ed6b65aee3f40bb07ea9731435a45715706ec324",
+    "public_repos\\music-caption-gating\\artifacts\\input\\frozen_development_settings.json": "a3a28e19e7ee8cecfb0bedbcfb6796eee6da80897b70d888a3641264ae7f540b",
+    "public_repos\\music-caption-gating\\artifacts\\input\\minimum_experiment.json": "512a98a739d598f1e596d921839fc9ed2d1f99bac1e546ab5175064a77e06ea6",
+    "public_repos\\music-caption-gating\\artifacts\\input\\cache\\active_manifest.json": "d539f76f57d4800fefd4abb2c9d13fa4f95b0f17365d81f16fe69610791eeb6f",
+    "public_repos\\music-caption-gating\\artifacts\\input\\cache\\model_spec.json": "d40cd4504609a034ca5637ebb204e135aea7fcc86b22b265d5dcc4d3ba65b07d"
+  },
+  "hw2_protected_files_unchanged_during_check": true,
+  "new_analyses_executed": false,
+  "external_preregistration": false
+}

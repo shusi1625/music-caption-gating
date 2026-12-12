@@ -1,0 +1,7 @@
+sample_id,track_id,first,middle,last,average_cosine,normalized_mean
+S01,25381,accept,reject,accept,reject,reject
+S02,1093794,accept,accept,accept,accept,accept
+S03,348881,reject,accept,accept,reject,accept
+S04,832634,accept,accept,accept,accept,accept
+S05,356420,accept,accept,accept,accept,accept
+S06,1235608,accept,accept,accept,accept,accept

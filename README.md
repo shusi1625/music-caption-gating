@@ -1,5 +1,7 @@
 # Caption gates for text-to-music retrieval
 
+**HW3 revision.** See [follow-up instructions and numerical checks](hw3/README.md). Run `python hw3/run.py` after regenerating the features below. The hosted evidence below covers the original two rates.
+
 Reproduction package for an NLP HW2 study of **first-excerpt versus pooled-excerpt caption gates** with a frozen CLAP model. This package preserves the original negative and inconclusive findings. It does not select new settings on the evaluation set.
 
 Release status: the public repository is available, and full source-to-results reproduction passed on a fresh Ubuntu 22.04 CPU runner. [Hosted run 44746495012](https://github.com/shusi1625/music-caption-gating/actions/runs/44746495012) tested commit [`c01402a`](https://github.com/shusi1625/music-caption-gating/commit/c01402ab564ce8208193afd91772c6930986c433); downloaded evidence was independently checked against the frozen results. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for scope and evidence.

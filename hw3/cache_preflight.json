@@ -1,0 +1,35 @@
+{
+  "checked_at_kst": "2026-12-12T18:09:15.482864+09:00",
+  "status": "passed",
+  "npz_checked": 408,
+  "checks": [
+    "array_shapes",
+    "finite_unit_embeddings",
+    "track_caption_identity",
+    "caption_order",
+    "manifest_sidecar_equality",
+    "npz_sha256",
+    "model_lineage_hash",
+    "caption_lineage",
+    "artist_disjoint_split"
+  ],
+  "counts": {
+    "development": {
+      "tracks": 99,
+      "artists": 39,
+      "queries": 21,
+      "query_artists": 14
+    },
+    "evaluation": {
+      "tracks": 309,
+      "artists": 108,
+      "queries": 69,
+      "query_artists": 38
+    }
+  },
+  "limitations": [
+    "No audio decoding or model inference rerun",
+    "No semantic caption validation",
+    "No HW3 outcome analysis performed"
+  ]
+}

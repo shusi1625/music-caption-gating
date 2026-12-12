@@ -1,0 +1,83 @@
+{
+  "status": "passed",
+  "analysis": "A",
+  "exploratory": true,
+  "sign": "Mean minus First; positive means more source captions rejected",
+  "original": {
+    "thresholds": [
+      0.32523579597473146,
+      0.47426729202270507
+    ],
+    "recalculated_thresholds": [
+      0.32523579597473146,
+      0.47426729202270507
+    ],
+    "rejection_counts": [
+      36,
+      65
+    ],
+    "rejection_rates": [
+      0.11650485436893204,
+      0.21035598705501618
+    ],
+    "delta_mean_minus_first": 0.09385113268608414
+  },
+  "thresholds": {
+    "first_window": {
+      "median": 0.3273552656173706,
+      "lower_95": 0.23642000883817682,
+      "upper_95": 0.3668286503851414
+    },
+    "normalized_12_window_mean": {
+      "median": 0.47534310817718506,
+      "lower_95": 0.4357442719489336,
+      "upper_95": 0.5105136632919312
+    }
+  },
+  "a1_fixed_evaluation": {
+    "delta": {
+      "median": 0.09385113268608415,
+      "lower_95": 0.0032362459546925737,
+      "upper_95": 0.18770226537216828
+    },
+    "positive_fraction": 0.977,
+    "rejection_rates": {
+      "first_window": {
+        "median": 0.11650485436893204,
+        "lower_95": 0.04854368932038835,
+        "upper_95": 0.1941747572815534
+      },
+      "normalized_12_window_mean": {
+        "median": 0.2168284789644013,
+        "lower_95": 0.129368932038835,
+        "upper_95": 0.2977346278317152
+      }
+    }
+  },
+  "a2_resampled_evaluation": {
+    "delta": {
+      "median": 0.09302325581395349,
+      "lower_95": -0.01223716451079835,
+      "upper_95": 0.20132013201320134
+    },
+    "positive_fraction": 0.9576,
+    "rejection_rates": {
+      "first_window": {
+        "median": 0.11294765840220386,
+        "lower_95": 0.034053390969098665,
+        "upper_95": 0.2023376142846912
+      },
+      "normalized_12_window_mean": {
+        "median": 0.2075199826001849,
+        "lower_95": 0.1111111111111111,
+        "upper_95": 0.3102047551693945
+      }
+    }
+  },
+  "limitations": [
+    "A1 is development sensitivity, not joint uncertainty",
+    "A2 is a percentile bootstrap approximation, not causal identification",
+    "Positive fractions are neither p-values nor posterior probabilities",
+    "No retrieval or lambda uncertainty analysis"
+  ]
+}
